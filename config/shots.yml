@@ -1,0 +1,37 @@
+# Gallery order and page sections. `pose` is the only part of the prompt that
+# changes from frame to frame, so model, light and backdrop stay the same.
+frames:
+  - id: g1_front
+    aspect: "4:5"
+    needs: [front]
+    pose: "standing front-on, weight on one leg, one hand loosely in a trouser pocket, eyes just off camera, framed from above the head to mid-thigh, 85 mm lens at chest height"
+  - id: g2_angle
+    aspect: "4:5"
+    needs: [front]
+    pose: "a front three-quarter view, clearly a front view and never a back view, sleeve hanging naturally, framed from above the head to mid-thigh, 85 mm lens"
+  - id: g3_back
+    aspect: "4:5"
+    needs: [back]
+    pose: "back to camera, arms relaxed, head turned slightly over the left shoulder, framed from above the head to mid-thigh, 85 mm lens"
+  - id: g4_chest
+    aspect: "4:5"
+    needs: [front, detail]
+    pose: "a tight crop from the lips to mid-chest, shoulders square, 100 mm macro"
+    raking: true
+  - id: g5_cuff
+    aspect: "4:5"
+    needs: [front, detail]
+    pose: "a crop from mid-chest to upper thigh, one hand relaxed so the cuff and the hem are both visible, 100 mm macro"
+    raking: true
+  - id: s1_hero
+    aspect: "16:9"
+    needs: [front]
+    pose: "exactly one person, once, standing in the right third of a wide frame, the left 60% empty backdrop for page text, some space above the hair"
+  - id: s2_story
+    aspect: "16:9"
+    needs: [front]
+    pose: "exactly one person, once, seated on a plain block in the backdrop colour in the right third of a wide frame, the left 60% empty backdrop"
+  - id: s3_strip
+    aspect: "9:16"
+    needs: [front]
+    pose: "full length from head to shoes, both feet on the floor, some floor left at the bottom for a caption, 50 mm lens at waist height"

@@ -1,0 +1,27 @@
+# Copy this per product. Paths are relative to this file.
+name: "Cable knit sweater, stone"
+
+# Say what is on the real garment, with counts and proportions.
+garment: >
+  crew-neck sweater in stone, three rope cables down the centre front with
+  moss-stitch panels beside them, plain sleeves, ribbed neck, cuffs and hem
+keep_plain: "the sleeves and the back carry no cables"
+worn: "untucked, the hem hanging over the trousers"
+trousers: "charcoal wool trousers and dark suede loafers"
+
+backdrop: "warm tan"
+light: "large soft key light from camera left, white bounce fill, subtle rim light"
+model: "an athletic South Asian man in his late twenties, short dark hair, light stubble"
+
+# Photos of the real garment only. Generated pictures drift a little further
+# from the product every time they are reused.
+references:
+  front: originals/front.jpg
+  back: originals/back.jpg
+  detail: originals/detail.jpg
+identity: originals/model.jpg      # optional, for the face and hair only
+
+gate:
+  min_offset_match: true           # a cable on the centre front must stay there
+  max_spacing_cv: 0.20
+  max_ratio_error: 0.15            # spacing against chest width
